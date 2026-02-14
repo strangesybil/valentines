@@ -1,0 +1,49 @@
+body {
+  background: url("images/bg2.png") no-repeat center center fixed; 
+  background-size: cover; 
+  padding-bottom:200px; 
+  overflow-y:hidden;
+}
+
+.lock img{
+    width:300px;
+    height:auto
+    position: absolute;
+    margin-left:565px;
+    margin-top:100px;
+}
+
+h1{
+    margin-left:525px;
+    font-family:Verdana, Geneva, Tahoma, sans-serif;
+    color:beige;
+}
+
+button{
+    background-color: rgb(255, 253, 254);
+    border: none;
+    display: block;
+    margin: 0 auto 0; /* top, left/right, bottom */
+    font-size: 15px;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    color:rgb(112, 23, 23);
+    font-weight: bold;
+    border-radius: 14px;
+    width: 150px;
+    height: 30px;
+    cursor: pointer;
+}
+
+button:hover{
+    animation: pulse79 0.8s ease-in-out infinite;
+}
+
+@keyframes pulse79{
+    0% { transform: scale(1); }
+    50% { transform: scale(1.07); }
+    100% { transform: scale(1); }
+}
+
+a{
+    text-decoration:none;
+}
